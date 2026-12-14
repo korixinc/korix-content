@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "AI Pricing Models: Per-Seat vs Per-Use vs Outcome (2026)"
-canonical_url: "https://korixinc.com/learning-center/ai-pricing-models-2026"
-description: "AI pricing models explained for 2026: per-seat, per-token, per-ticket, per-resolution (outcome-based), hybrid, and bespoke. Pick on TCO, not the trial."
+title: "Enterprise AI Pricing Models: Per-Seat vs Per-Use vs Outcome (2026)"
+canonical_url: "https://korixinc.com/learning-center/ai-pricing-models"
+description: "Enterprise AI pricing models compared on real 3-year cost. The cheapest to trial is rarely cheapest at scale, plus the 5 questions to ask any AI vendor before you sign."
 tags: ["AI", "Enterprise AI", "B2B"]
 date: 2026-05-23 09:00:00 +0000
 ---
 
-> **This article was originally published on [korixinc.com](https://korixinc.com/learning-center/ai-pricing-models-2026).**
-> Read the canonical version at: <https://korixinc.com/learning-center/ai-pricing-models-2026>
+> **This article was originally published on [korixinc.com](https://korixinc.com/learning-center/ai-pricing-models).**
+> Read the canonical version at: <https://korixinc.com/learning-center/ai-pricing-models>
 
 # AI Pricing Models: Per-Seat vs Per-Use vs Outcome (2026)
 
@@ -214,11 +214,11 @@ Compare on 12-month and 36-month total cost at projected scale, not on the trial
 
 ---
 
-*Originally published at [korixinc.com](https://korixinc.com/learning-center/ai-pricing-models-2026) — read with the full design + comments.*
+*Originally published at [korixinc.com](https://korixinc.com/learning-center/ai-pricing-models) — read with the full design + comments.*
 
 
 *Tags: AI, Enterprise AI, B2B*
 
 
 **IMPORTANT: in Medium → Story Settings → 'More options' → set canonical URL to:**
-`https://korixinc.com/learning-center/ai-pricing-models-2026`
+`https://korixinc.com/learning-center/ai-pricing-models`
